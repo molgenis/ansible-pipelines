@@ -72,7 +72,15 @@ public_sources: []
 private_sources: []
 refdata: [
   'Prepkits',
+  '1000G',
+  'dbSNP',
+  'Ensembl',
+  'GAD',
+  'gencode',
+  'GRC',
+  'UMCG'
 ]
+
 static_easyconfigs:
   - 'c/cluster-utils/cluster-utils-v26.01.1-GCCcore-13.3.0.eb'
   - 'd/depad-utils/depad-utils-v26.04.3.eb'
