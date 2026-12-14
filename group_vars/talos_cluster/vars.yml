@@ -68,4 +68,5 @@ static_easyconfigs:
   - 'j/Java/Java-21.eb'
   - 'j/Java/Java-25-LTS.eb'
   - 'j/Java/Java-25.eb'
+  - 'p/Python/Python-3.15.eb'
 ...
