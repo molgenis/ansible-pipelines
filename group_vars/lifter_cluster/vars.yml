@@ -47,13 +47,27 @@ group_module_versions:
 #
 public_sources: []
 private_sources: []
-refdata: []
+refdata: [
+  'Prepkits',
+  '1000G',
+  'dbSNP',
+  'Ensembl',
+  'GAD',
+  'gencode',
+  'GRC',
+  'UMCG'
+]
 static_easyconfigs:
   - 'c/cluster-utils/cluster-utils-v26.09.1-GCCcore-13.3.0.eb'
   - 'd/depad-utils/depad-utils-v26.04.3.eb'
   - 'j/Java/Java-8-LTS.eb'
   - 'j/Java/Java-11-LTS.eb'
+  - 'j/Java/Java-11.eb'
   - 'j/Java/Java-17-LTS.eb'
+  - 'j/Java/Java-17.eb'
   - 'j/Java/Java-21-LTS.eb'
+  - 'j/Java/Java-21.eb'
   - 'j/Java/Java-25-LTS.eb'
+  - 'j/Java/Java-25.eb'
+  - 'p/Python/Python-3.15.eb'
 ...
