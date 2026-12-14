@@ -45,6 +45,7 @@ static_easyconfigs:
   - 'j/Java/Java-25-LTS.eb'
   - 'j/Java/Java-25.eb'
   - 'm/make/make-4.3-GCCcore-11.3.0.eb'
+  - 'p/Python/Python-3.15.eb'
   - 'r/R/R-4.2.2-foss-2022a-bare.eb'
   - 's/SAMtools/SAMtools-1.19.2-GCCcore-11.3.0.eb'
   - 'v/VEP/VEP-107-GCC-11.3.0.eb'
