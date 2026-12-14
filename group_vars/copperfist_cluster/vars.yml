@@ -20,6 +20,11 @@ lmod_version: 9.4.2
 easybuild_version: 5.4.2
 eb_user: umcg-envsync
 eb_group: umcg-depad
+scr_lfs: tmp06
+tmp_lfs: tmp16
+labgnk_prm: prm46
+labgnk_dat: dat46
+
 group_module_versions:
   umcg-gd:
     NGS_Automated:
